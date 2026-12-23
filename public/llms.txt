@@ -1,0 +1,16 @@
+# Teja Priyan AI — Tejapriyan-8B Model
+
+> Personal open-weight 8B parameter language model (Tejapriyan-8B, based on Qwen3-8B) fine-tuned by Teja Priyan Sivaraj using Supervised Fine-Tuning (SFT) and GRPO reinforcement learning for verifiable text-to-SQL reasoning and private offline execution.
+
+## Live URLs
+- [Interactive Model Showcase & SQL Sandbox](https://tejapriyan-ai-model.vercel.app/)
+- [GGUF Weights on Hugging Face](https://huggingface.co/teja161615/Tejapriyan-8B-GGUF)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/tejapriyan-ai-model)
+
+## Key Features
+- **GRPO Verifiable SQL Reasoning:** Trained against a live SQLite execution reward sandbox (57.7% Spider dev text-to-SQL accuracy).
+- **Private Local Inference:** Runs 100% offline via Ollama (`ollama run tejapriyan`) or zero-install terminal CLI (`npx tejapriyan`).
+- **Browser SQL Sandbox:** Built-in WebAssembly SQLite execution verifier and interactive architecture explorer.
+
+## Author
+- Teja Priyan Sivaraj — [GitHub](https://github.com/TejaPriyan) · [Hugging Face](https://huggingface.co/teja161615)
